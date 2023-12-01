@@ -53,6 +53,38 @@ In the "Notas" tab you can view:
   - Employee who provided the service
 
 <img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/85b60d23-7f01-40b0-992a-ffabfe1aa97c" alt="PainelComandas" width="900"/>
+<br><br><br>
+
+<i><b>FORNECEDOR</b></i>
+
+In the "Fornecedor" tab you can view:
+
+* A table with registered suppliers, containing:
+  - Name and category
+  - Location and delivery time
+  - CNPJ and telephone
+
+* Through the text box above the table you can search for a specific supplier you want to find
+
+<img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/b9a16623-8b30-4f64-89c4-af2c6593ffcd" alt="PainelFornecedor" width="900"/>
+<br><br><br>
+
+<i><b>PRATOS</b></i>
+
+In the "Pratos" tab you can view:
+
+* Six graphs containing, respectively, data from:
+  - Best-selling main dishes
+  - Best-selling desserts
+  - Best-selling drinks
+  - Least-selling main dishes
+  - Less sold desserts
+  - Least sold drinks
+
+* These graphs quantify the performance of dishes, desserts and drinks throughout the period that records are stored.
+
+<img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/16643e9a-25d3-4ff9-9615-391500e626f7" alt="PainelPratos" width="900"/>
+<br><br><br>
 
 
 
