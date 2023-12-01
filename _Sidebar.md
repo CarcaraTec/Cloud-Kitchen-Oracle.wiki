@@ -13,3 +13,11 @@
     * [Operations Panel](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/USER-MANUAL#operations-panel)
 
 * [DEVOPS DOCUMENTATION](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVOPS-DOCUMENTATION)
+  * [Introduction](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVOPS-DOCUMENTATION#introduction)
+  * [Task Control](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVOPS-DOCUMENTATION#task-control)
+  * [Branch Management](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVOPS-DOCUMENTATION#branch-management)
+  * [Continuous Integration (CI)](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVOPS-DOCUMENTATION#continuous-integration-ci)
+  * [Testing](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVOPS-DOCUMENTATION#testing)
+  * [Deployment](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVOPS-DOCUMENTATION#deployment)
+  * [Documentation](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVOPS-DOCUMENTATION#documentation)
+  * [Interconnection of Processes](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVOPS-DOCUMENTATION#interconnection-of-processes)
