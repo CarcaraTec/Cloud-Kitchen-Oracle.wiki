@@ -2,6 +2,7 @@
 
 ## Introduction
 The DevOps practice, integrating development and operations, revolutionizes the software development lifecycle. This project incorporated fundamental DevOps principles to optimize efficiency and quality. We will delve into each aspect in-depth, from task control to automated deployment, highlighting tool choices and adopted strategies.
+<br><br><br>
 
 ## Task Control
 ### YouTrack for Requirement Management
@@ -12,7 +13,7 @@ Task control followed an agile methodology with short iterations and constant us
 
 ### Commit and Requirement Traceability
 The integration between YouTrack and the version control system extended to ensure clear traceability between commits and requirements. Each commit was associated with a specific task, providing a granular view of implemented changes concerning project requirements. This traceability was valuable for audits, impact analysis, and understanding code evolution in response to customer requirements.
-<br><br>
+<br><br><br>
 
 ## Branch Management
 
@@ -24,7 +25,7 @@ Branch management included a rigorous code review practice. Before merging a fea
 
 ### Conflict Minimization and Continuous Integration
 The Gitflow strategy, with its clear branch segregation, minimized conflicts during simultaneous feature development by different team members. Continuous integration was implemented in tandem, ensuring each feature was tested and validated before merging into the develop branch. This ensured the main code remained stable and ready for new implementations.
-<br><br>
+<br><br><br>
 
 ## Continuous Integration (CI)
 
@@ -36,7 +37,7 @@ Continuous Integration was not just a practice but a strict policy. The policy s
 
 ### Immediate Feedback and Rapid Iteration
 The use of CI provided immediate feedback to developers. By identifying test failures or code pattern violations, the pipeline issued instant alerts. This practice accelerated issue identification and correction, allowing for rapid iterations and an agile development cycle.
-<br><br>
+<br><br><br>
 
 ## Testing
 
@@ -48,7 +49,7 @@ Jacoco was incorporated for code coverage assessment. This critical component pr
 
 ### Continuous Testing Practice
 The testing practice extended beyond feature development. Continuous tests were conducted as part of continuous integration, ensuring new implementations didn't introduce regressions and that the system's integrity was maintained.
-<br><br>
+<br><br><br>
 
 ## Deployment
 
@@ -57,7 +58,7 @@ The deployment process, often prone to human errors, was fully automated through
 
 ### Gradual Deployment Strategy
 A gradual deployment strategy was adopted to mitigate risks. Instead of an instant update, the deployment process involved controlled steps. The new code was validated for stability, and then progressively implemented in production environments. This allowed for quick rollback in case of issues and ensured a seamless experience for end-users.
-<br><br>
+<br><br><br>
 
 ## Documentation
 
@@ -68,7 +69,7 @@ Documentation, often underestimated, played a crucial role in the project. GitHu
 The backend API was thoroughly documented using Swagger. This provided an interactive interface to explore endpoints, input parameters, and expected outputs. Swagger not only simplified developer understanding of the API but also facilitated integration with other parts of the system.
 
 The application swagger address is available at http://168.138.135.134:8081/swagger-ui/index.html#/
-<br><br>
+<br><br><br>
 
 ## Interconnection of Processes
 ### Continuous Improvement Cycle
@@ -76,3 +77,6 @@ Each aspect addressed in this project was not just an isolated practice but an i
 
 ### Continuous Feedback
 The DevOps cycle is not static; it is fueled by continuous feedback. Code review practices provided valuable insights into code quality. Test reports and code coverage metrics guided additional improvements. This holistic DevOps approach not only accelerated the development cycle but also established an environment conducive to innovation and resilience.
+<br><br><br>
+
+[Return to top](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVOPS-DOCUMENTATION#devops-documentation)
