@@ -37,3 +37,16 @@ Continuous Integration was not just a practice but a strict policy. The policy s
 ### Immediate Feedback and Rapid Iteration
 The use of CI provided immediate feedback to developers. By identifying test failures or code pattern violations, the pipeline issued instant alerts. This practice accelerated issue identification and correction, allowing for rapid iterations and an agile development cycle.
 <br><br>
+
+## Testing
+
+### JUnit for Unit Testing
+Quality assurance was intrinsic to the testing practice, and JUnit emerged as the primary framework for unit testing. Each system component was accompanied by rigorous unit tests, covering both positive and negative scenarios. The testing approach was driven by use cases, ensuring essential functionalities were validated.
+
+### Jacoco for Coverage Assessment
+Jacoco was incorporated for code coverage assessment. This critical component provided a holistic view of which parts of the code were exercised by the tests. Detailed coverage analysis allowed for identifying test gaps and directing efforts towards higher-risk areas.
+
+### Continuous Testing Practice
+The testing practice extended beyond feature development. Continuous tests were conducted as part of continuous integration, ensuring new implementations didn't introduce regressions and that the system's integrity was maintained.
+<br><br>
+
