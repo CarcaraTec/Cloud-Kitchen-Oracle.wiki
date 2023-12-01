@@ -46,7 +46,7 @@ In the "Notas" tab you can view:
   - Average length of stay in the restaurant 
   - Average billing of orders
 
-* a table with the service commands containing:
+* A table with the service commands containing:
   - Quantity of items
   - Note price
   - Opening and closing times of the command
@@ -86,5 +86,17 @@ In the "Pratos" tab you can view:
 <img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/16643e9a-25d3-4ff9-9615-391500e626f7" alt="PainelPratos" width="900"/>
 <br><br><br>
 
+### Personnel Management
+
+By clicking on the "Gestão" item in the sidebar, you can Track service distribution, average staff ratings, and manage team details
+* View graphs depicting service distribution and average ratings.
+* Consult the staff table, click on an employee for additional details
+
+<img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/0483a00d-3037-487b-bef8-3e00ab70c7af" alt="GestaoPessoal" width="900"/>
+
+On this screen you can choose a range of days from the calendar above to view:
+- <i><b>On the first card:</b></i> A pie chart showing the employees who worked in that period of time and the percentage of services provided by each one
+- <i><b>On the second card:</b></i> A bar chart showing the employees who worked in that period of time and the average evaluation scores each received
+- And below a table containing all your employees where you can view their role and their day off
 
 
