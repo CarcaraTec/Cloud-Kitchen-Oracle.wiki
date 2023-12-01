@@ -88,7 +88,7 @@ In the "Pratos" tab you can view:
 
 ### Personnel Management
 
-By clicking on the "Gestão" item in the sidebar, you can Track service distribution, average staff ratings, and manage team details
+By clicking on the "Gestão" item in the sidebar, you can track service distribution, average staff ratings, and manage team details
 * View graphs depicting service distribution and average ratings.
 * Consult the staff table, click on an employee for additional details
 
@@ -98,5 +98,16 @@ On this screen you can choose a range of days from the calendar above to view:
 - <i><b>On the first card:</b></i> A pie chart showing the employees who worked in that period of time and the percentage of services provided by each one
 - <i><b>On the second card:</b></i> A bar chart showing the employees who worked in that period of time and the average evaluation scores each received
 - And below a table containing all your employees where you can view their role and their day off
+<br>
+
+If you click on the name of one of your employees in the table, you can go to that employee's specific page, where it shows:
+- How many services he performed out of the total number of services
+- What is your average rating
+- Reviews received
+
+<img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/8ff5dc47-a0c3-465a-978d-bb5b84a17a76" alt="GestaoFuncionario" width="900"/>
+<br><br><br>
+
+
 
 
