@@ -155,5 +155,5 @@ In the "Alerta" tab you can:
 <img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/804322ca-aaea-427c-9748-7074090e74aa" alt="OperacoesAlerta" width="900"/>
 <br><br><br>
 
-[Return to top](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/USER-MANUAL/_edit#project-overview)
+[Return to top](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/USER-MANUAL/project-overview)
 
