@@ -8,7 +8,7 @@ The DevOps practice, integrating development and operations, revolutionizes the 
 ### YouTrack for Requirement Management
 JetBrains' YouTrack emerged as a robust choice for task and requirement control. The tool facilitated an agile approach, making it easy to create, assign, and trace tasks. Each task represented a specific requirement, providing a detailed view of project progress and dependencies. The continuous integration between YouTrack and the version control system established a cohesive environment for development.
 
-<img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/de275516-6047-44dc-844e-bf04e055c624" alt="youtrack" width="500"/>
+<img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/de275516-6047-44dc-844e-bf04e055c624" alt="youtrack" width="700"/>
 <br><br>
 
 ### Task Control Strategy
@@ -23,7 +23,7 @@ The integration between YouTrack and the version control system extended to ensu
 ### Gitflow Strategy
 Branch management adopted the Gitflow strategy, a robust approach to organizing the workflow. The structure involved maintaining main branches like master and develop, along with feature and bugfix branches. Each feature or fix was developed in a specific branch, isolating it from the main code until completion. The strategy provided an organized development environment and facilitated code review and change incorporation.
 
-<img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/86cf9662-f4e0-4588-b1ae-3b8c0b76b244" alt="branchs" width="500"/>
+<img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/86cf9662-f4e0-4588-b1ae-3b8c0b76b244" alt="branchs" width="700"/>
 <br><br>
 
 ### Code Review Process
@@ -38,7 +38,7 @@ The Gitflow strategy, with its clear branch segregation, minimized conflicts dur
 ### GitHub Actions for Automation
 Continuous Integration (CI) was incorporated into the project through the GitHub Actions platform. With each push or pull request, a CI pipeline was triggered, consisting of several crucial steps. This included code compilation, execution of unit tests, static code analysis, and code coverage evaluation using Jacoco. The use of parallel jobs optimized the efficiency of the process and ensured quick issue identification.
 
-<img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/8c7cde4b-fc98-4199-880e-dac8982f5ee7" alt="action" width="500"/>
+<img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/8c7cde4b-fc98-4199-880e-dac8982f5ee7" alt="action" width="700"/>
 <br><br>
 
 ### Continuous Integration Policy
@@ -53,7 +53,7 @@ The use of CI provided immediate feedback to developers. By identifying test fai
 ### JUnit for Unit Testing
 Quality assurance was intrinsic to the testing practice, and JUnit emerged as the primary framework for unit testing. Each system component was accompanied by rigorous unit tests, covering both positive and negative scenarios. The testing approach was driven by use cases, ensuring essential functionalities were validated.
 
-<img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/9309a041-1345-48bb-ab6e-c92b0ed90f5b" alt="test" width="500"/>
+<img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/9309a041-1345-48bb-ab6e-c92b0ed90f5b" alt="test" width="700"/>
 <br><br>
 
 ### Jacoco for Coverage Assessment
@@ -68,7 +68,7 @@ The testing practice extended beyond feature development. Continuous tests were 
 ### GitHub Actions for Automated Deployment
 The deployment process, often prone to human errors, was fully automated through GitHub Actions. After a pull request approval and merge into the master branch, a deployment pipeline was triggered. This pipeline packaged the application, transferred it to the production server via SFTP, and executed specific startup and update procedures.
 
-<img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/0747bd8a-498f-449c-b45f-00e5610d913d" alt="deploy" width="500"/>
+<img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/0747bd8a-498f-449c-b45f-00e5610d913d" alt="deploy" width="700"/>
 <br><br>
 
 ### Gradual Deployment Strategy
