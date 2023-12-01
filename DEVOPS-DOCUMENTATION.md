@@ -57,3 +57,14 @@ The deployment process, often prone to human errors, was fully automated through
 
 ### Gradual Deployment Strategy
 A gradual deployment strategy was adopted to mitigate risks. Instead of an instant update, the deployment process involved controlled steps. The new code was validated for stability, and then progressively implemented in production environments. This allowed for quick rollback in case of issues and ensured a seamless experience for end-users.
+<br><br>
+
+## Documentation
+
+### GitHub Wiki and Swagger for Transparency
+Documentation, often underestimated, played a crucial role in the project. GitHub Wiki was chosen as the central repository for documentation, covering everything from project overview to technical details. Topics such as architecture, deployment processes, and best practices were meticulously documented.
+
+### Swagger for API Documentation
+The backend API was thoroughly documented using Swagger. This provided an interactive interface to explore endpoints, input parameters, and expected outputs. Swagger not only simplified developer understanding of the API but also facilitated integration with other parts of the system.
+
+The application swagger address is available at http://168.138.135.134:8081/swagger-ui/index.html#/
