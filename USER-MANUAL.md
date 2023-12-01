@@ -108,6 +108,15 @@ If you click on the name of one of your employees in the table, you can go to th
 <img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/8ff5dc47-a0c3-465a-978d-bb5b84a17a76" alt="GestaoFuncionario" width="900"/>
 <br><br><br>
 
+### Operations Panel
 
+By clicking on the "Operações" item in the sidebar, you can record: 
+- Purchases
+- Stock entries and exits 
+- And set alerts for low stock or near expiry
+<img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/7c040a7d-a753-440e-b658-4fb80a394de5" alt="OperacoesCompra" width="500"/>
+<img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/d83c81b6-109b-4eee-b1bd-3c7ee55959a3" alt="OperacoesEntrada" width="500"/>
+<img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/c0e494cd-847e-4698-a750-e1ea876cda21" alt="OperacoesSaida" width="500"/>
+<img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/804322ca-aaea-427c-9748-7074090e74aa" alt="OperacoesAlerta" width="500"/>
 
 
