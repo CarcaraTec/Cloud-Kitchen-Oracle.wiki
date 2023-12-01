@@ -8,6 +8,9 @@ The DevOps practice, integrating development and operations, revolutionizes the 
 ### YouTrack for Requirement Management
 JetBrains' YouTrack emerged as a robust choice for task and requirement control. The tool facilitated an agile approach, making it easy to create, assign, and trace tasks. Each task represented a specific requirement, providing a detailed view of project progress and dependencies. The continuous integration between YouTrack and the version control system established a cohesive environment for development.
 
+<img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/de275516-6047-44dc-844e-bf04e055c624" alt="youtrack" width="500"/>
+<br><br>
+
 ### Task Control Strategy
 Task control followed an agile methodology with short iterations and constant user feedback. Regular meetings occurred at each stage of the lifecycle to ensure tasks aligned with customer expectations. Close collaboration between the development team and the customer was essential for continuous adjustments and keeping the project customer-centric.
 
@@ -34,6 +37,9 @@ The Gitflow strategy, with its clear branch segregation, minimized conflicts dur
 
 ### GitHub Actions for Automation
 Continuous Integration (CI) was incorporated into the project through the GitHub Actions platform. With each push or pull request, a CI pipeline was triggered, consisting of several crucial steps. This included code compilation, execution of unit tests, static code analysis, and code coverage evaluation using Jacoco. The use of parallel jobs optimized the efficiency of the process and ensured quick issue identification.
+
+<img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/8c7cde4b-fc98-4199-880e-dac8982f5ee7" alt="action" width="500"/>
+<br><br>
 
 ### Continuous Integration Policy
 Continuous Integration was not just a practice but a strict policy. The policy stated that no code could be merged without passing all CI pipeline checks. This ensured that only tested and validated code was incorporated into the main codebase, maintaining repository integrity and preventing regressions.
