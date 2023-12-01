@@ -8,4 +8,5 @@
   * [Acessing the Application](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/USER-MANUAL#acessing-the-application)
   * [Key Features](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/USER-MANUAL#key-features)
     * [Daily Dashboard View](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/USER-MANUAL#daily-dashboard-view)
+    * [General Panels](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/USER-MANUAL#general-panels)
 * [DEVELOPER MANUAL](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVELOPER-MANUAL)
