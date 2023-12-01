@@ -121,7 +121,7 @@ By clicking on the "Operações" item in the sidebar, you can record:
 In the "Registrar Compra" tab you can:
 * Insert a purchase order for a product, determining the value, the supplier and also have the possibility of adding more items in the same purchase order
 
-<img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/7c040a7d-a753-440e-b658-4fb80a394de5" alt="OperacoesCompra" width="800"/>
+<img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/7c040a7d-a753-440e-b658-4fb80a394de5" alt="OperacoesCompra" width="900"/>
 <br><br><br>
 
 <i><b>ENTRADA ESTOQUE</b></i>
@@ -129,7 +129,7 @@ In the "Registrar Compra" tab you can:
 In the "Entrada estoque" tab you can:
 * Register the entry of an ingredient into your stock, informing the weight, quantity, expiration date and which purchase order that product came from
 
-<img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/d83c81b6-109b-4eee-b1bd-3c7ee55959a3" alt="OperacoesEntrada" width="800"/>
+<img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/d83c81b6-109b-4eee-b1bd-3c7ee55959a3" alt="OperacoesEntrada" width="900"/>
 <br><br><br>
 
 <i><b>SAÍDA ESTOQUE</b></i>
@@ -137,7 +137,7 @@ In the "Entrada estoque" tab you can:
 In the "Saída estoque" tab you can:
 * Record the departure of an ingredient from your stock, informing how much came out, for what reason and in the preparation of which dish it was used
 
-<img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/c0e494cd-847e-4698-a750-e1ea876cda21" alt="OperacoesSaida" width="800"/>
+<img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/c0e494cd-847e-4698-a750-e1ea876cda21" alt="OperacoesSaida" width="900"/>
 <br><br><br>
 
 <i><b>ALERTA</b></i>
@@ -152,7 +152,7 @@ In the "Alerta" tab you can:
 
 * And the email to send the alert
 
-<img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/804322ca-aaea-427c-9748-7074090e74aa" alt="OperacoesAlerta" width="800"/>
+<img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/804322ca-aaea-427c-9748-7074090e74aa" alt="OperacoesAlerta" width="900"/>
 <br><br><br>
 
 [Return to top](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/USER-MANUAL/_edit#project-overview)
