@@ -22,6 +22,8 @@ In the back end, Java and the Spring framework were utilized, complemented by an
 
 [See the user manual](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/USER-MANUAL)
 
+[See the developer's manual](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVELOPER'S-MANUAL)
+
 [See the devops documentation](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVOPS-DOCUMENTATION)
 
 [Return to top](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki#cloud-kicthen---restaurant-manager)
