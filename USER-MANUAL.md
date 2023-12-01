@@ -31,8 +31,28 @@ By clicking on the "Painel" item in the sidebar, you can visualize specific info
 <i><b>ESTOQUE</b></i>
 
 In the "Estoque" tab you can view:
-* A table of the ingredients that are stored in your stock, the category and quantity of each one, using the text box above the table you can search for a specific input
+* A table of the ingredients that are stored in your stock, the category and quantity of each one
+* Through the text box above the table you can search for a specific input you want to find
 
 <img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/0ad1e380-bb3d-4ba8-b0b5-111734d61cde" alt="PainelEstoque" width="900"/>
+<br><br><br>
+
+<i><b>NOTAS</b></i>
+
+In the "Notas" tab you can view:
+* Four cards that represent information about the services that are respectively:
+  - Total revenue
+  - Total services 
+  - Average length of stay in the restaurant 
+  - Average billing of orders
+
+* a table with the service commands containing:
+  - Quantity of items
+  - Note price
+  - Opening and closing times of the command
+  - Employee who provided the service
+
+<img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/85b60d23-7f01-40b0-992a-ffabfe1aa97c" alt="PainelComandas" width="900"/>
+
 
 
