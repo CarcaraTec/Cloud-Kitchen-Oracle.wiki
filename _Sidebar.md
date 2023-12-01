@@ -2,6 +2,7 @@
   * [Project Objective](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/CLOUD-KITCHEN-DOCUMENTATION#project-objective)
   * [Requirements](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/CLOUD-KITCHEN-DOCUMENTATION#requirements)
   * [Methodology](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/CLOUD-KITCHEN-DOCUMENTATION#methodology)
+<br><br><br>
 
 * [USER MANUAL](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/USER-MANUAL)
   * [Project Overview](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/USER-MANUAL#project-overview)
@@ -11,6 +12,7 @@
     * [General Panels](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/USER-MANUAL#general-panels)
     * [Personnel Management](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/USER-MANUAL#personnel-management)
     * [Operations Panel](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/USER-MANUAL#operations-panel)
+<br><br><br>
 
 * [DEVOPS DOCUMENTATION](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVOPS-DOCUMENTATION)
   * [Introduction](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVOPS-DOCUMENTATION#introduction)
@@ -37,6 +39,7 @@
     * [Wiki](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVOPS-DOCUMENTATION#github-wiki-and-swagger-for-transparency)
     * [Swagger](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVOPS-DOCUMENTATION#swagger-for-api-documentation)
   * [Interconnection of Processes](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVOPS-DOCUMENTATION#interconnection-of-processes)
+<br><br><br>
 
 * [DEVELOPER'S MANUAL](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVELOPER'S-MANUAL)
   * [Backend Development](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVELOPER'S-MANUAL#backend-development)
