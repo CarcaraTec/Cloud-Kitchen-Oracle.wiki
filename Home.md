@@ -21,5 +21,5 @@ The inventory management system was developed following a rigorous and agile met
 In the back end, Java and the Spring framework were utilized, complemented by an Oracle Cloud database. On the front end, Vue.js was employed. The project's stages encompassed requirements analysis, design, implementation, and testing. Regular feedbacks were conducted with users throughout each stage to ensure the system met their evolving needs and expectations. This structured approach aimed to enhance collaboration, efficiency, and adaptability in response to the evolving technological landscape.
 
 [See the user manual](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/USER-MANUAL)
-
+[See the devops documentation](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVOPS-DOCUMENTATION)
 [Return to top](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki#cloud-kicthen---restaurant-manager)
