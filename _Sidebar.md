@@ -4,4 +4,8 @@
   * [Methodology](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/CLOUD-KITCHEN-DOCUMENTATION#methodology)
 
 * [USER MANUAL](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/USER-MANUAL)
+  * [Project Overview](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/USER-MANUAL#project-overview)
+  * [Acessing the Application](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/USER-MANUAL#acessing-the-application)
+  * [Key Features](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/USER-MANUAL#key-features)
+    * [Daily Dashboard View](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/USER-MANUAL#daily-dashboard-view)
 * [DEVELOPER MANUAL](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVELOPER-MANUAL)
