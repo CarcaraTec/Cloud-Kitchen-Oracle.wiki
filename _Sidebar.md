@@ -11,4 +11,5 @@
     * [General Panels](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/USER-MANUAL#general-panels)
     * [Personnel Management](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/USER-MANUAL#personnel-management)
     * [Operations Panel](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/USER-MANUAL#operations-panel)
-* [DEVELOPER MANUAL](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVELOPER-MANUAL)
+
+* [DEVOPS DOCUMENTATION](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVOPS-DOCUMENTATION)
