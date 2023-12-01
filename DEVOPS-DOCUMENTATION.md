@@ -20,6 +20,9 @@ The integration between YouTrack and the version control system extended to ensu
 ### Gitflow Strategy
 Branch management adopted the Gitflow strategy, a robust approach to organizing the workflow. The structure involved maintaining main branches like master and develop, along with feature and bugfix branches. Each feature or fix was developed in a specific branch, isolating it from the main code until completion. The strategy provided an organized development environment and facilitated code review and change incorporation.
 
+<img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/86cf9662-f4e0-4588-b1ae-3b8c0b76b244" alt="branchs" width="500"/>
+<br><br>
+
 ### Code Review Process
 Branch management included a rigorous code review practice. Before merging a feature or fix, a mandatory review process involving peer code review was required. This practice not only ensured code quality but also facilitated knowledge dissemination within the team. Constructive comments and discussions during reviews contributed to a culture of continuous improvement.
 
