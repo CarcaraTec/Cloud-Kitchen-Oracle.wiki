@@ -9,4 +9,5 @@
   * [Key Features](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/USER-MANUAL#key-features)
     * [Daily Dashboard View](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/USER-MANUAL#daily-dashboard-view)
     * [General Panels](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/USER-MANUAL#general-panels)
+    * [Personnel Management](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/USER-MANUAL#personnel-management)
 * [DEVELOPER MANUAL](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVELOPER-MANUAL)
