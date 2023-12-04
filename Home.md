@@ -75,7 +75,7 @@ In the back end, Java and the Spring framework were utilized, complemented by an
 
 [See the devops documentation](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVOPS-DOCUMENTATION)
 
-[See the developer's manual](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVELOPER'S-MANUAL)
+[See the technologies and tools](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/TECHNOLOGIES,-LIBRARIES-AND-TOOLS)
 
 [See the user manual](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/USER-MANUAL)
 
