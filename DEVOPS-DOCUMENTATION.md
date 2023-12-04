@@ -137,7 +137,9 @@ The testing practice extended beyond feature development. Continuous tests were 
 ### GitHub Actions for Automated Deployment
 The deployment process, often prone to human errors, was fully automated through GitHub Actions. After a pull request approval and merge into the master branch, a deployment pipeline was triggered. This pipeline packaged the application, transferred it to the production server via SFTP, and executed specific startup and update procedures.
 
-<img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/0747bd8a-498f-449c-b45f-00e5610d913d" alt="deploy" width="700"/>
+The code that contains the job configuration for deployment is contained within the maven.yaml file within the .github/workflows folder within the project
+
+<img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/f32721eb-69a2-48ed-aaea-f138a7e932a8" alt="deploy3" width="700"/>
 <br><br>
 
 ### Gradual Deployment Strategy
