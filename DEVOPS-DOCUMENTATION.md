@@ -11,6 +11,13 @@ JetBrains' YouTrack emerged as a robust choice for task and requirement control.
 <img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/de275516-6047-44dc-844e-bf04e055c624" alt="youtrack" width="700"/>
 <br><br>
 
+### Creating a new task
+
+To create a new task, you must click on the + symbol in the backlog column and fill in the task information, such as the title, description, the requirement it belongs to and other necessary information
+
+<img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/ee6820ea-276e-46e8-8b09-bcb3a84e658d" alt="criandotask" width="700"/>
+<br><br>
+
 ### Task Control Strategy
 Task control followed an agile methodology with short iterations and constant user feedback. Regular meetings occurred at each stage of the lifecycle to ensure tasks aligned with customer expectations. Close collaboration between the development team and the customer was essential for continuous adjustments and keeping the project customer-centric.
 
@@ -26,6 +33,17 @@ Branch management adopted the Gitflow strategy, a robust approach to organizing 
 <img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/86cf9662-f4e0-4588-b1ae-3b8c0b76b244" alt="branchs" width="700"/>
 <br><br>
 
+### Creating new branches
+
+To create new branches, you must go to your project's terminal and, from your project's developer branch, create a branch of it by typing the command:
+
+>"git checkout -b "branch type/code task"
+
+For example 
+
+>"git checkout -b "feature/CCC-0100"
+
+This way, all changes made will be in your new branch
 ### Code Review Process
 Branch management included a rigorous code review practice. Before merging a feature or fix, a mandatory review process involving peer code review was required. This practice not only ensured code quality but also facilitated knowledge dissemination within the team. Constructive comments and discussions during reviews contributed to a culture of continuous improvement.
 
