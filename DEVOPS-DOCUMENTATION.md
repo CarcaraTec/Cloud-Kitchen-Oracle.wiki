@@ -129,6 +129,8 @@ Documentation, often underestimated, played a crucial role in the project. GitHu
 The backend API was thoroughly documented using Swagger. This provided an interactive interface to explore endpoints, input parameters, and expected outputs. Swagger not only simplified developer understanding of the API but also facilitated integration with other parts of the system.
 
 The application swagger address is available at http://168.138.135.134:8081/swagger-ui/index.html#/
+
+<img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/2401160f-19ff-419b-bd3d-87ac4248b948" alt="swagger" width="700"/>
 <br><br><br>
 
 ## Interconnection of Processes
