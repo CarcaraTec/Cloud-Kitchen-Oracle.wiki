@@ -111,8 +111,18 @@ Quality assurance was intrinsic to the testing practice, and JUnit emerged as th
 <img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/9309a041-1345-48bb-ab6e-c92b0ed90f5b" alt="test" width="700"/>
 <br><br>
 
+### Creating a new test
+To create a new test, you must create a new class in the project's tests folder. This class must contain the name of the class you will test, ending with the name "test" at the end
+
+<img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/402d5a18-e53f-4ac1-923c-4b132db3cba1" alt="createtest" width="700"/>
+<br><br>
+
 ### Jacoco for Coverage Assessment
 Jacoco was incorporated for code coverage assessment. This critical component provided a holistic view of which parts of the code were exercised by the tests. Detailed coverage analysis allowed for identifying test gaps and directing efforts towards higher-risk areas.
+
+To run the Jacoco, you need to type this code on terminal
+>mvn test jacoco:report
+
 
 ### Continuous Testing Practice
 The testing practice extended beyond feature development. Continuous tests were conducted as part of continuous integration, ensuring new implementations didn't introduce regressions and that the system's integrity was maintained.
