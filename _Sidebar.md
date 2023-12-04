@@ -4,32 +4,6 @@
   * [Methodology](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/CLOUD-KITCHEN-DOCUMENTATION#methodology)
 <br><br><br>
 
-* [USER MANUAL](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/USER-MANUAL)
-  * [Project Overview](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/USER-MANUAL#project-overview)
-  * [Acessing the Application](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/USER-MANUAL#acessing-the-application)
-  * [Key Features](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/USER-MANUAL#key-features)
-    * [Daily Dashboard View](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/USER-MANUAL#daily-dashboard-view)
-    * [General Panels](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/USER-MANUAL#general-panels)
-    * [Personnel Management](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/USER-MANUAL#personnel-management)
-    * [Operations Panel](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/USER-MANUAL#operations-panel)
-<br><br><br>
-
-
-* [DEVELOPER'S MANUAL](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVELOPER'S-MANUAL)
-  * [Backend Development](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVELOPER'S-MANUAL#backend-development)
-    * [Requirements](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVELOPER'S-MANUAL#requirements)
-    * [Technologies and Tools](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVELOPER'S-MANUAL#technologies-and-tools)
-    * [Build](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVELOPER'S-MANUAL#build-and-dependency-management)
-    * [Testing](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVELOPER'S-MANUAL#testing)
-    * [Continuous Integration (CI)](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVELOPER'S-MANUAL#continuous-integration-ci)
-    * [Deployment](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVELOPER'S-MANUAL#deployment)
-  * [Frontend Development](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVELOPER'S-MANUAL#frontend-development)
-    * [Requirements](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVELOPER'S-MANUAL#requirements-1)
-    * [Technologies and Tools](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVELOPER'S-MANUAL#technologies-and-tools-1)
-    * [Development Setup](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVELOPER'S-MANUAL#development-environment-setup)
-    * [Continuous Integration (CI)](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVELOPER'S-MANUAL#continuous-integration-ci-1)
-<br><br><br>
-
 * [DEVOPS DOCUMENTATION](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVOPS-DOCUMENTATION)
   * [Introduction](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVOPS-DOCUMENTATION#introduction)
   * [Task Control](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVOPS-DOCUMENTATION#task-control)
@@ -55,3 +29,30 @@
     * [Wiki](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVOPS-DOCUMENTATION#github-wiki-and-swagger-for-transparency)
     * [Swagger](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVOPS-DOCUMENTATION#swagger-for-api-documentation)
   * [Interconnection of Processes](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVOPS-DOCUMENTATION#interconnection-of-processes)
+<br><br><br>
+
+
+* [DEVELOPER'S MANUAL](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVELOPER'S-MANUAL)
+  * [Backend Development](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVELOPER'S-MANUAL#backend-development)
+    * [Requirements](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVELOPER'S-MANUAL#requirements)
+    * [Technologies and Tools](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVELOPER'S-MANUAL#technologies-and-tools)
+    * [Build](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVELOPER'S-MANUAL#build-and-dependency-management)
+    * [Testing](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVELOPER'S-MANUAL#testing)
+    * [Continuous Integration (CI)](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVELOPER'S-MANUAL#continuous-integration-ci)
+    * [Deployment](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVELOPER'S-MANUAL#deployment)
+  * [Frontend Development](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVELOPER'S-MANUAL#frontend-development)
+    * [Requirements](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVELOPER'S-MANUAL#requirements-1)
+    * [Technologies and Tools](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVELOPER'S-MANUAL#technologies-and-tools-1)
+    * [Development Setup](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVELOPER'S-MANUAL#development-environment-setup)
+    * [Continuous Integration (CI)](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVELOPER'S-MANUAL#continuous-integration-ci-1)
+<br><br><br>
+
+
+* [USER MANUAL](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/USER-MANUAL)
+  * [Project Overview](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/USER-MANUAL#project-overview)
+  * [Acessing the Application](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/USER-MANUAL#acessing-the-application)
+  * [Key Features](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/USER-MANUAL#key-features)
+    * [Daily Dashboard View](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/USER-MANUAL#daily-dashboard-view)
+    * [General Panels](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/USER-MANUAL#general-panels)
+    * [Personnel Management](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/USER-MANUAL#personnel-management)
+    * [Operations Panel](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/USER-MANUAL#operations-panel)
