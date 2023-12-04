@@ -41,10 +41,24 @@ This restaurant management web development challenge offers an exciting opportun
 
 #### Functional Requirements:
 
-* Develop an organizational dashboard for personnel, suppliers, and supplies.
-* Create dashboards for employee flow, customer flow, inventory, and best-selling dishes.
-* Develop a comparator for customer vs. personnel vs. inventory and another for predicting ingredient needs for dish preparation.
-* In the comparator, check ingredients and present what needs to be purchased; in the personnel comparator, consider customer flow.
+* Develop an organizational dashboard for 
+  - personnel 
+  - suppliers 
+  - supplies
+
+* Create dashboards for 
+  - employee flow
+  - customer flow
+  - inventory
+  - best-selling dishes
+
+* Develop a comparator for 
+  - customer vs. personnel vs. inventory
+  - predicting ingredient needs for dish preparation
+
+* In the comparator 
+  - check ingredients and present what needs to be purchased
+  - in the personnel comparator, consider customer flow
 
 #### Non-Functional Requirements:
 
