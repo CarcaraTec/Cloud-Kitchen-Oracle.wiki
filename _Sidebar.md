@@ -28,6 +28,7 @@
     * [Feedback](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVOPS-DOCUMENTATION#immediate-feedback-and-rapid-iteration)
   * [Testing](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVOPS-DOCUMENTATION#testing)
     * [JUnit](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVOPS-DOCUMENTATION#junit-for-unit-testing)
+    * [Creating a new test](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVOPS-DOCUMENTATION#creating-a-new-test)
     * [Coverage](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVOPS-DOCUMENTATION#jacoco-for-coverage-assessment)
     * [Continuous Testing](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVOPS-DOCUMENTATION#continuous-testing-practice)
   * [Deployment](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVOPS-DOCUMENTATION#deployment)
