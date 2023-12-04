@@ -1,7 +1,11 @@
 * [CLOUD KITCHEN DOCUMENTATION](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki)
   * [Project Objective](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/CLOUD-KITCHEN-DOCUMENTATION#project-objective)
-  * [Requirements](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/CLOUD-KITCHEN-DOCUMENTATION#requirements)
-  * [Methodology](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/CLOUD-KITCHEN-DOCUMENTATION#methodology)
+  * [Features](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki#main-features-and-functionality)
+  * [Project Relevance](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki#project-relevance-to-the-restaurant-industry)
+  * [Requirement](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki#requirements-presented)
+    * [Functional Requirements](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki#functional-requirements)
+    * [Non-Functional Requirements](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki#non-functional-requirements)
+  * [Methodology](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki#methodology)
 <br><br><br>
 
 * [DEVOPS DOCUMENTATION](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVOPS-DOCUMENTATION)
