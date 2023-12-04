@@ -123,6 +123,10 @@ Jacoco was incorporated for code coverage assessment. This critical component pr
 To run the Jacoco, you need to type this code on terminal
 >mvn test jacoco:report
 
+To see your code coverage, you must access the target/site/index.html folder. In this file there will be an html containing the coverage levels of your code
+
+<img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/deebd2e1-f1b2-42a0-8d50-45c9d6ab3a84" alt="coverage" width="700"/>
+<br><br>
 
 ### Continuous Testing Practice
 The testing practice extended beyond feature development. Continuous tests were conducted as part of continuous integration, ensuring new implementations didn't introduce regressions and that the system's integrity was maintained.
