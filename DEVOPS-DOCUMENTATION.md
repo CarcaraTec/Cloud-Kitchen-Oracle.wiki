@@ -86,6 +86,16 @@ Continuous Integration (CI) was incorporated into the project through the GitHub
 <img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/8c7cde4b-fc98-4199-880e-dac8982f5ee7" alt="action" width="700"/>
 <br><br>
 
+CI configuration files are contained within the .github/workflows folder of the project repository
+
+<img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/2b48ecea-e961-4b8b-846d-ea016b8d2500" alt="workflow" width="700"/>
+<br><br>
+
+By detailing the job process you can have access to the processes that the actions execute and whether they occurred correctly or had failures
+
+<img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/ce9dc396-deb7-4ab6-8543-765c399927db" alt="build" width="700"/>
+<br><br>
+
 ### Continuous Integration Policy
 Continuous Integration was not just a practice but a strict policy. The policy stated that no code could be merged without passing all CI pipeline checks. This ensured that only tested and validated code was incorporated into the main codebase, maintaining repository integrity and preventing regressions.
 
