@@ -44,6 +44,33 @@ For example
 >"git checkout -b "feature/CCC-0100"
 
 This way, all changes made will be in your new branch
+<br><br> 
+
+### Committing your changes
+To commit your changes you must first add the files you created using the command
+>git add .
+
+After that, you will commit your changes locally using the command
+>git commit -m "CODE TASK - Description of the task performed"
+
+After committing your changes locally, you can commit your branch remotely using the command
+>git push
+<br><br>
+
+### Merging your branches into developer
+After uploading your branch, you can open a pull request to merge your changes into the developer branch. To open a pull request, go to your project's github repository and click on "Pull Requests" and "New pull request"
+
+<img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/c3c7fc67-73f4-4718-8c82-933bc29a2d58" alt="pr" width="700"/>
+<br><br>
+
+After that, select the developer branch as a base, and your feature branch to be compared
+
+<img src="https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/assets/89170220/af69e33b-85be-42bf-9bc1-2a5c8c524bec" alt="merge" width="400"/>
+<br><br>
+
+After this procedure, create your pull request and wait for someone's approval to analyze and merge your changes into the developer branch
+<br><br>
+
 ### Code Review Process
 Branch management included a rigorous code review practice. Before merging a feature or fix, a mandatory review process involving peer code review was required. This practice not only ensured code quality but also facilitated knowledge dissemination within the team. Constructive comments and discussions during reviews contributed to a culture of continuous improvement.
 
