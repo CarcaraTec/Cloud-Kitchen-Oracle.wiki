@@ -41,7 +41,7 @@
 <br><br><br>
 
 
-* [DEVELOPER'S MANUAL](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVELOPER'S-MANUAL)
+* [TECHNOLOGIES, LIBRARIES AND TOOLS](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/TECHNOLOGIES,-LIBRARIES-AND-TOOLS)
   * [Backend Development](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVELOPER'S-MANUAL#backend-development)
     * [Requirements](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVELOPER'S-MANUAL#requirements)
     * [Technologies and Tools](https://github.com/CarcaraTec/Cloud-Kitchen-Oracle/wiki/DEVELOPER'S-MANUAL#technologies-and-tools)
