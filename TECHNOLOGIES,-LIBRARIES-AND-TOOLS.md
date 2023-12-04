@@ -1,4 +1,4 @@
-# Developer's Manual
+# Technologies, Libraries and Tools
 
 ## Backend Development
 
