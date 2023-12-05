@@ -8,7 +8,7 @@ To contribute to the backend development of the Cloud Kitchen application, ensur
 JDK 17: The project is developed using Java 17. Make sure you have the appropriate JDK version installed.
 <br><br>
 
-### Technologies and Tools
+### Technologies And Tools
 The backend stack utilizes the following technologies and tools:
 
 - Spring Boot: The application is built using the Spring Boot framework.
