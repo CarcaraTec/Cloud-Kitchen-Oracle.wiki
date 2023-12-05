@@ -10,7 +10,7 @@ JDK 17: The project is developed using Java 17. Make sure you have the appropria
 
 ### Technologies And Tools
 The backend stack utilizes the following technologies and tools:
-
+- nova funiionlalidade
 - Spring Boot: The application is built using the Spring Boot framework.
 - Spring Boot Starter Data JPA: For simplified data access using the Java Persistence API.
 - Spring Boot Starter Web: For building RESTful APIs and web applications.
