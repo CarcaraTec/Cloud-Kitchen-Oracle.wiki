@@ -1,6 +1,7 @@
 # Technologies, Libraries and Tools
 
 ## Backend Development
+To access the cloud repository with secure files used in the project, use the url: https://drive.google.com/drive/folders/1dYCXSUldH7BK2Y5s7czbDu904ketILpS
 
 ### Requirements
 To contribute to the backend development of the Cloud Kitchen application, ensure that you have the following prerequisites:
